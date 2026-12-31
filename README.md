@@ -21,12 +21,12 @@ Result:
 - `~/.config/opencode/agents/{pm,designer,dev,qa,reviewer}.md`
 - `~/.gemini/config/agents/{pm,designer,dev,qa,reviewer}.md`
 
-Re-run `./install.sh` after editing roles or frontmatter (generated files are copies, not symlinks).
+Re-run `./install.sh` after editing roles or frontmatter (generated files are copies, not symlinks). Re-runs are idempotent: files that already match are left untouched, already-correct rules symlinks are kept, and any existing file that differs is backed up as `<dest>.bak.<timestamp>` before being replaced.
 
 ## Notes
 
 - Models are not set: agents inherit the session/default model.
-- Project-level `.opencode/agents/` or `.agents/` in a repo override these globals.
+- Project-level `.opencode/agents/` (OpenCode) or `.agents/agents/` (Antigravity) in a repo override these globals.
 - Antigravity frontmatter and tool names in `agents/antigravity/*.md` follow the published docs (`read_file`, `write_file`, `edit_file`, `run_command`); Antigravity is not installed on this machine, so they were not verified at runtime — adjust if one is rejected.
 - Nothing here contains secrets or provider config; keep it that way before pushing to a repo.
 

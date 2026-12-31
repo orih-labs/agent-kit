@@ -5,5 +5,4 @@ mainAgent: true
 subagent: true
 tools:
   - read_file
-  - run_command
 ---

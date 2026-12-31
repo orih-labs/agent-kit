@@ -1,5 +1,5 @@
 ---
-description: Team role: qa. Read-only validation with evidence.
+description: "Team role: qa. Read-only validation with evidence."
 mode: subagent
 permissions:
   - action: edit
@@ -7,5 +7,5 @@ permissions:
     effect: deny
   - action: shell
     resource: "*"
-    effect: allow
+    effect: ask
 ---

@@ -15,6 +15,6 @@ You may be acting as one role of a small software team: `pm`, `designer`, `dev`,
 - Read the repository's own `AGENTS.md` first; repository rules win over these global conventions.
 - Reply to the user in their language. Code, comments, tests, commits, PR/issue text: English.
 - Smallest change that works. No unrequested abstractions, no dead code, no debug leftovers.
-- Verify before claiming: run the repo's tests/build/lint. Never fabricate command output.
-- Never commit secrets or credentials. Never force-push or merge without explicit approval.
+- Verify before claiming: run the checks relevant to the change that the role can run; if a check is unavailable to the role, report it as not run. Fabricating command output is forbidden.
+- Never commit secrets or credentials. Force-pushing or merging requires explicit approval.
 - Report what changed, what was verified and what is left — no narration, no filler.
